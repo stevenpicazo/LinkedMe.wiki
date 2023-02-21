@@ -43,52 +43,52 @@
 
 ## Posts
 
-### Viewing Posts
+* Viewing Posts
 
-* As a logged in user, I want see posts that are made.
-  * Should display column of posts.
-    * I can view my posts
-    * I can view other users posts.
+  * As a logged in user, I want see posts that are made.
+    * Should display column of posts.
+      * I can view my posts
+      * I can view other users posts.
       
-### Creating Posts
+* Creating Posts
 
-* As a logged in user, I want create posts.
-  * When I click on the button to create a post:
-    * I can enter the title of the post.
-    * I can enter the body of the post.
+  * As a logged in user, I want create posts.
+    * When I click on the button to create a post:
+      * I can enter the title of the post.
+      * I can enter the body of the post.
 
-### Updating Posts
+* Updating Posts
 
-* As a logged in user, I want edit my posts.
-  * When I click on the button to edit a post:
-    * I can edit the title of the post.
-    * I can edit the body of the post.
+  * As a logged in user, I want edit my posts.
+    * When I click on the button to edit a post:
+      * I can edit the title of the post.
+      * I can edit the body of the post.
  
-### Deleting Posts
+* Deleting Posts
 
-* As a logged in user, I want to be able to delete my posts.
-  * When I click on the button to delete a post:
-    * I am prompted with a message if I am sure I want to delete the post.
+  * As a logged in user, I want to be able to delete my posts.
+    * When I click on the button to delete a post:
+      * I am prompted with a message if I am sure I want to delete the post.
 
 ## Comments
 
-### Viewing Comments
+* Viewing Comments
 
-* As a logged in user, I want to be view all comments of a post.
+  * As a logged in user, I want to be view all comments of a post.
 
-### Creating Comments
+* Creating Comments
 
-* As a logged in user, I want to be able to comment on posts.
-   * I can fill out a form with the content of the comment I am posting.
+  * As a logged in user, I want to be able to comment on posts.
+    * I can fill out a form with the content of the comment I am posting.
 
-### Editing Comments
+* Editing Comments
 
-* As a logged in user, I want to be able to edit my comments from a post.
-   * I can edit the previous form with the content pre-populated so that I can easily update my comment.
+  * As a logged in user, I want to be able to edit my comments from a post.
+    * I can edit the previous form with the content pre-populated so that I can easily update my comment.
 
-### Deleting Comments
+* Deleting Comments
 
-* As a logged in user, I want to be able to delete my comments from a post.
+  * As a logged in user, I want to be able to delete my comments from a post.
 
 
 
