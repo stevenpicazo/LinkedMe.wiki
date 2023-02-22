@@ -19,3 +19,15 @@
 - Comments are able to be edited by user who made them.
 - Comments are able to deleted by user who made them.
 
+## Likes
+- Likes can be viewed by all users.
+- Likes can be made by a logged in user.
+- Liked can be deleted by a logged in user.
+
+## Messaging
+- User will be able to message other users.
+- The corresponding user will be able to view those messages
+- Those messages will be allowed to edited by the users who made them.
+
+## Network
+- Users can connect (follow) each other
