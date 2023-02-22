@@ -26,11 +26,13 @@
 
 ## Messaging
 - User will be able to message other users.
-- The corresponding user will be able to view those messages
+- The corresponding user will be able to view those messages.
 - Those messages will be allowed to edited by the users who made them.
 
 ## Network
-- Users can connect (follow) each other
+- Users can connect (follow) each other.
+- Connections can be viewed.
+- Connections can be edited or deleted.
 
 ## Search Bar 
 - Allows users to use search bar to search for other users 
