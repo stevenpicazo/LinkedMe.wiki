@@ -31,3 +31,6 @@
 
 ## Network
 - Users can connect (follow) each other
+
+## Search Bar 
+- Allows users to use search bar to search for other users 
