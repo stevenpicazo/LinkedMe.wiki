@@ -7,6 +7,10 @@
 - Logged in users are directed to their home feed where posts made by other users are shown.
 - Logged out users are directed to a splash page asking them to login again.
 
+## User Profiles
+- Other users profiles are accessible 
+- Users can edit their profile
+
 ## Posts
 - Posts can be made by logged in users
 - User can edit their own posts.
