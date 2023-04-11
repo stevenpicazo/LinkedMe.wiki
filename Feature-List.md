@@ -40,3 +40,7 @@
 
 ## Search Bar 
 - Allows users to use search bar to search for other users 
+
+## Theme
+- Switch between light or dark mode
+
